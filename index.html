@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Result Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Student Result Portal</h1>
+
+<form id="form">
+    <input id="name" placeholder="Student Name" required>
+    <input id="roll" placeholder="Roll Number" required>
+
+    <input type="number" id="english" placeholder="English" min="0" max="100" required>
+    <input type="number" id="math" placeholder="Math" min="0" max="100" required>
+    <input type="number" id="science" placeholder="Science" min="0" max="100" required>
+
+    <button type="submit" id="btn">Add Student</button>
+</form>
+
+<div class="summary">
+    <h3>Students: <span id="count">0</span></h3>
+    <h3>Average: <span id="average">0</span>%</h3>
+    <h3>Topper: <span id="topper">None</span></h3>
+</div>
+
+<button onclick="window.print()">Print Report</button>
+
+<table>
+    <thead>
+        <tr>
+            <th>Rank</th>
+            <th>Roll</th>
+            <th>Name</th>
+            <th>English</th>
+            <th>Math</th>
+            <th>Science</th>
+            <th>Total</th>
+            <th>Percentage</th>
+            <th>Grade</th>
+            <th>Result</th>
+            <th class="action">Actions</th>
+        </tr>
+    </thead>
+    <tbody id="data"></tbody>
+</table>
+
+<script src="script.js"></script>
+</body>
+</html>
